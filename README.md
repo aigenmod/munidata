@@ -9,6 +9,10 @@ can't show. Everything writes into `data/` and
 is safe to re-run (fetchers top off rather than re-download where it
 matters).
 
+> **Not investment advice.** This is a personal research project. Nothing here
+> is a recommendation to buy, sell, or hold any security. See
+> [Disclaimer](#disclaimer).
+
 ## Scripts
 
 ### `src/fetch-VMATX_yf.py` — VMATX (and FTMA) daily EOD (yfinance)
@@ -111,3 +115,22 @@ python src/forecast_vmatx.py          # or --ftma-now 8.59, --morning-end 11:00,
 |---|---|---|---|---|---|
 | **VMATX** | Vanguard Massachusetts Tax-Exempt Fund | Open-end mutual fund | 1998‑12‑09 | Seeks high current income exempt from federal and Massachusetts personal income tax; one NAV strike per day, priced at the 16:00 close. Intended for Massachusetts residents. | [investor.vanguard.com/investment-products/mutual-funds/profile/vmatx](https://investor.vanguard.com/investment-products/mutual-funds/profile/vmatx) |
 | **FTMA** | Franklin Massachusetts Municipal Income ETF | Exchange-traded fund | 2025‑11‑10 | Franklin Templeton ETF investing in investment-grade municipal bonds exempt from federal and Massachusetts personal income tax, maturities of at least three years. Pulled in here because it trades intraday like a stock, giving real hourly bars that VMATX's single daily NAV can't provide. | [franklintempleton.com/.../franklin-massachusetts-municipal-income-etf/FTMA](https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/48338/SINGLCLASS/franklin-massachusetts-municipal-income-etf/FTMA) |
+
+## Disclaimer
+
+This repository is a personal research and educational project. It is **not
+investment, financial, tax, or legal advice**, and nothing in it is a
+recommendation or solicitation to buy, sell, or hold VMATX, FTMA, or any other
+security.
+
+- The forecasts are statistical model outputs. They can be wrong, and past
+  model accuracy says nothing about future results.
+- Data comes from third-party sources (Yahoo Finance via yfinance, FRED) and may
+  be delayed, incomplete, or inaccurate. Nothing here is checked against
+  official fund records.
+- The author is not affiliated with Vanguard, Franklin Templeton, or the
+  Federal Reserve.
+
+Use anything here at your own risk. Talk to a qualified professional before
+making investment decisions. The code is provided "as is", without warranty of
+any kind.
